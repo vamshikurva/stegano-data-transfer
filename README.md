@@ -88,6 +88,4 @@ This project uses encryption and steganography together to provide secure and hi
 ---
 
 ## Author
-
-Your Name
-Vamshi 
+Vamshi K
